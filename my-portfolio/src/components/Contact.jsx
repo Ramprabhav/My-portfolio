@@ -5,7 +5,12 @@ const Contact = () => {
     <section id="contact">
       <div className="container">
         <h2>Contact Me</h2>
-        <p>Email: prabhav273209@gmail.com</p>
+       <p>
+  Email:{" "}
+  <a href="mailto:prabhav273209@gmail.com">
+    prabhav273209@gmail.com
+  </a>
+</p>
         <p>
           LinkedIn:{" "}
           <a
@@ -24,6 +29,16 @@ const Contact = () => {
             rel="noreferrer"
           >
             github.com/ramprabhav
+          </a>
+        </p>
+        <p>
+         leetcode:{" "}
+          <a
+            href="https://leetcode.com/u/ramprabhav_sahani/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            leetcode.com/ramprabhav_sahani
           </a>
         </p>
       </div>
